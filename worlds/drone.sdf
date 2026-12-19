@@ -56,5 +56,11 @@
                 </visual>
             </link>
         </model>
+        <include>
+            <name>drone</name>
+            <pose>0 0 0.2 0 0 0</pose>
+            <static>true</static>
+            <uri>https://fuel.gazebosim.org/1.0/ENGINEERER554/models/Drone</uri>
+        </include>
     </world>
 </sdf>
